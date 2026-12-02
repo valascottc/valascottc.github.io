@@ -1,0 +1,1307 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>庥花豆mv媒体在线_音乐短片在线观看_华语MV新歌首发</title>
+<meta name="description" content="庥花豆mv媒体在线聚合华语音乐短片与原创MV首发，提供新歌短片、幕后花絮、导演剪辑版、播放榜单与歌单整理，适合追新歌与收藏音乐影像的乐迷。">
+<meta name="keywords" content="音乐短片,华语MV首发,幕后花絮,导演剪辑版,MV榜单">
+<style>
+:root{
+  --bg:#0e0f14;
+  --bg-soft:#15171f;
+  --panel:#1b1e28;
+  --panel-2:#222633;
+  --line:#2c3142;
+  --text:#e8eaf2;
+  --text-2:#a8aec2;
+  --text-3:#767d95;
+  --brand:#ff5a7a;
+  --brand-2:#ffb35c;
+  --accent:#3ddad7;
+  --violet:#8b7cff;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --header-h:58px;
+  --notice-h:38px;
+  --gap:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1100px 520px at 82% -8%,rgba(139,124,255,.16),transparent 62%),
+    radial-gradient(900px 460px at 8% 4%,rgba(255,90,122,.13),transparent 60%),
+    var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:15px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* ---------- 吸顶公告条 + 页头 ---------- */
+.sticky-top{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(14px);
+  background:rgba(14,15,20,.92);
+  border-bottom:1px solid var(--line);
+}
+.notice{
+  min-height:var(--notice-h);
+  display:flex;align-items:center;gap:10px;
+  padding:6px 20px;
+  font-size:12.5px;
+  color:var(--text-2);
+  background:linear-gradient(90deg,rgba(255,90,122,.16),rgba(139,124,255,.14) 55%,rgba(61,218,215,.10));
+  border-bottom:1px solid rgba(255,255,255,.05);
+  overflow:hidden;
+}
+.notice .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--brand);flex:none;
+  box-shadow:0 0 0 3px rgba(255,90,122,.2);
+}
+.notice b{color:var(--text);font-weight:600}
+.notice .sep{color:var(--text-3)}
+.notice .nt-link{margin-left:auto;color:var(--accent);white-space:nowrap;font-weight:600}
+.notice .nt-link:hover{text-decoration:underline}
+
+.header{
+  min-height:var(--header-h);
+  display:flex;align-items:center;gap:18px;
+  padding:0 20px;
+  max-width:1440px;margin:0 auto;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.1}
+.brand-text .bn{font-size:16.5px;font-weight:800;letter-spacing:.4px}
+.brand-text .bs{font-size:10.5px;color:var(--text-3);letter-spacing:2px;text-transform:uppercase}
+.nav{display:flex;align-items:center;gap:2px;flex-wrap:wrap;margin-left:6px}
+.nav a{
+  padding:7px 11px;font-size:13.5px;color:var(--text-2);border-radius:8px;
+  transition:.18s;
+}
+.nav a:hover{color:var(--text);background:var(--panel-2)}
+.hd-actions{display:flex;align-items:center;gap:8px;margin-left:auto;flex:none}
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-wrap input{
+  width:176px;padding:7px 30px 7px 11px;font-size:13px;
+  background:var(--panel);border:1px solid var(--line);border-radius:20px;
+  color:var(--text);transition:.2s;
+}
+.search-wrap input::placeholder{color:var(--text-3)}
+.search-wrap input:focus{width:212px;border-color:var(--accent);outline:none}
+.search-wrap .sicon{position:absolute;right:10px;color:var(--text-3);pointer-events:none;font-size:12px}
+.btn-ghost{
+  padding:7px 13px;font-size:13px;border:1px solid var(--line);border-radius:20px;
+  color:var(--text-2);transition:.18s;white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn-solid{
+  padding:7px 14px;font-size:13px;border-radius:20px;font-weight:600;
+  background:linear-gradient(120deg,var(--brand),#ff8a5c);color:#1a0d12;
+  transition:.18s;white-space:nowrap;
+}
+.btn-solid:hover{filter:brightness(1.08)}
+
+/* 搜索反馈 */
+.search-feedback{
+  display:none;max-width:1440px;margin:0 auto;padding:0 20px 10px;
+  font-size:12.5px;color:var(--accent);
+}
+.search-feedback.on{display:block}
+.search-feedback.empty{color:var(--brand-2)}
+.is-hidden{display:none !important}
+
+/* ---------- 布局 ---------- */
+.shell{max-width:1440px;margin:0 auto;padding:0 20px 60px}
+.layout{
+  display:grid;
+  grid-template-columns:184px minmax(0,1fr) 268px;
+  gap:var(--gap);
+  align-items:start;
+  padding-top:24px;
+}
+.channel-col{position:sticky;top:calc(var(--header-h) + var(--notice-h) + 16px)}
+.aside-col{position:sticky;top:calc(var(--header-h) + var(--notice-h) + 16px)}
+@media(max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 268px}
+  .channel-col{position:static;grid-column:1/-1;order:-1}
+  .channel-col .ch-list{display:flex;flex-wrap:wrap;gap:8px}
+  .channel-col .side-card{display:none}
+}
+@media(max-width:740px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:16px}
+  .aside-col{position:static}
+  .nav{display:none}
+  .search-wrap input{width:120px}
+  .search-wrap input:focus{width:150px}
+  .hd-actions .btn-ghost{display:none}
+}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:20px;
+  background:
+    radial-gradient(680px 300px at 88% 8%,rgba(139,124,255,.30),transparent 66%),
+    radial-gradient(520px 260px at 6% 96%,rgba(255,90,122,.24),transparent 64%),
+    linear-gradient(160deg,#1a1c27,#12141c 70%);
+  padding:34px 34px 30px;
+  margin-bottom:26px;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:52px 52px;
+  mask-image:radial-gradient(circle at 70% 20%,#000 10%,transparent 72%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px;align-items:center}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;color:var(--brand-2);letter-spacing:1.4px;
+  border:1px solid rgba(255,179,92,.35);border-radius:20px;padding:4px 12px;
+  background:rgba(255,179,92,.08);margin-bottom:16px;
+}
+.hero h1{
+  font-size:clamp(27px,3.5vw,42px);
+  letter-spacing:1px;
+  background:linear-gradient(100deg,#fff,#ffd9e2 42%,#c9c2ff 86%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  margin-bottom:14px;
+}
+.hero-desc{color:var(--text-2);font-size:14.5px;max-width:560px;margin-bottom:22px}
+.hero-desc strong{color:var(--text);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:11px;align-items:center}
+.hero-cta .btn-solid{padding:10px 20px;font-size:14px;border-radius:24px}
+.hero-cta .btn-ghost{padding:10px 18px;font-size:13.5px;border-radius:24px}
+.hero-stats{display:flex;gap:22px;margin-top:24px;flex-wrap:wrap}
+.hero-stats div{display:flex;flex-direction:column}
+.hero-stats .num{font-size:20px;font-weight:800;color:var(--accent);letter-spacing:.5px}
+.hero-stats .lbl{font-size:11.5px;color:var(--text-3);letter-spacing:.6px}
+.hero-visual{position:relative;width:100%;aspect-ratio:1/1;justify-self:end}
+.hero-visual svg{width:100%;height:100%;overflow:visible}
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:minmax(0,1fr)}
+  .hero-visual{display:none}
+  .hero{padding:26px 22px}
+}
+
+/* ---------- 侧栏通用 ---------- */
+.side-card{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:16px 15px;
+  margin-bottom:16px;
+}
+.side-title{
+  font-size:12px;letter-spacing:1.6px;color:var(--text-3);
+  text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:7px;
+}
+.side-title::before{content:"";width:3px;height:12px;border-radius:2px;background:var(--brand)}
+.ch-list li{margin-bottom:2px}
+.ch-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 10px;border-radius:9px;font-size:13.5px;color:var(--text-2);
+  transition:.16s;
+}
+.ch-list a:hover{background:var(--panel-2);color:var(--text)}
+.ch-list a .cnt{font-size:11px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.ch-list a.hot .cnt{color:var(--brand-2)}
+
+/* 榜单 */
+.rank-list{counter-reset:rk;display:flex;flex-direction:column;gap:2px}
+.rank-list li{
+  counter-increment:rk;display:flex;gap:10px;align-items:flex-start;
+  padding:8px 6px;border-radius:8px;transition:.16s;
+}
+.rank-list li:hover{background:var(--panel-2)}
+.rank-list li::before{
+  content:counter(rk);flex:none;width:19px;height:19px;border-radius:6px;
+  display:grid;place-items:center;font-size:11px;font-weight:700;
+  background:var(--panel-2);color:var(--text-3);margin-top:2px;
+}
+.rank-list li:nth-child(1)::before{background:linear-gradient(130deg,var(--brand),#ff9a4d);color:#1a0d12}
+.rank-list li:nth-child(2)::before{background:rgba(255,179,92,.28);color:var(--brand-2)}
+.rank-list li:nth-child(3)::before{background:rgba(139,124,255,.26);color:#b9b0ff}
+.rank-list .rk-name{font-size:13px;color:var(--text);line-height:1.45}
+.rank-list .rk-meta{font-size:11px;color:var(--text-3)}
+
+/* 更新流 */
+.feed li{
+  display:flex;gap:9px;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.06);
+  font-size:12.8px;
+}
+.feed li:last-child{border-bottom:0}
+.feed .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none;margin-top:8px}
+.feed .ft{color:var(--text-2)}
+.feed .ft b{color:var(--text);font-weight:600}
+.feed time{color:var(--text-3);font-size:11px;flex:none;margin-left:auto;padding-left:8px}
+
+/* ---------- 主栏板块 ---------- */
+.section{margin-bottom:30px}
+.sec-head{display:flex;align-items:flex-end;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.sec-head h2{
+  font-size:19px;letter-spacing:.4px;display:flex;align-items:center;gap:9px;
+}
+.sec-head h2::before{
+  content:"";width:4px;height:17px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--violet));
+}
+.sec-head .sec-note{font-size:12.5px;color:var(--text-3);margin-left:auto}
+.sec-head .sec-note a{color:var(--accent)}
+.sec-head .sec-note a:hover{text-decoration:underline}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(150deg,var(--panel),#171a23);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;font-size:14.5px;color:var(--text-2);
+}
+.overview p+p{margin-top:13px}
+.overview strong{color:var(--text);font-weight:600}
+.overview .hl{color:var(--brand-2)}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:15px}
+.mv-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.mv-card:hover{transform:translateY(-3px);border-color:rgba(255,90,122,.45);box-shadow:var(--shadow)}
+.mv-card .cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0b0c11}
+.mv-card .cover img{width:100%;height:100%;object-fit:cover;transition:.35s}
+.mv-card:hover .cover img{transform:scale(1.05)}
+.mv-card .badge{
+  position:absolute;left:9px;top:9px;font-size:10.5px;padding:3px 8px;border-radius:20px;
+  background:rgba(12,13,18,.78);color:var(--accent);border:1px solid rgba(61,218,215,.35);
+  backdrop-filter:blur(4px);
+}
+.mv-card .dur{
+  position:absolute;right:9px;bottom:9px;font-size:10.5px;padding:2px 7px;border-radius:5px;
+  background:rgba(12,13,18,.8);color:#dfe3f0;font-variant-numeric:tabular-nums;
+}
+.mv-card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.mv-card h3{font-size:14.5px;line-height:1.45}
+.mv-card .desc{font-size:12.5px;color:var(--text-2);line-height:1.62;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px}
+.tag{
+  font-size:11px;padding:2px 8px;border-radius:20px;
+  background:rgba(139,124,255,.13);color:#b9b0ff;border:1px solid rgba(139,124,255,.22);
+}
+.tag.pink{background:rgba(255,90,122,.13);color:#ff9db1;border-color:rgba(255,90,122,.24)}
+.tag.cyan{background:rgba(61,218,215,.12);color:#8cebe9;border-color:rgba(61,218,215,.22)}
+.mv-card .meta{
+  display:flex;align-items:center;gap:10px;font-size:11.5px;color:var(--text-3);
+  border-top:1px solid rgba(255,255,255,.06);padding-top:9px;
+}
+.mv-card .meta .score{color:var(--brand-2);font-weight:700;font-variant-numeric:tabular-nums}
+.mv-card .meta .hot{margin-left:auto;color:var(--text-2)}
+
+/* 最新更新列表 */
+.update-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.update-list li{
+  display:flex;align-items:flex-start;gap:13px;padding:12px 16px;
+  border-bottom:1px solid rgba(255,255,255,.05);transition:.16s;
+}
+.update-list li:last-child{border-bottom:0}
+.update-list li:hover{background:var(--panel-2)}
+.update-list .ut{
+  flex:none;font-size:11px;padding:3px 8px;border-radius:6px;margin-top:2px;
+  background:rgba(61,218,215,.12);color:var(--accent);border:1px solid rgba(61,218,215,.2);
+  font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+.update-list .ut.new{background:rgba(255,90,122,.14);color:#ff9db1;border-color:rgba(255,90,122,.26)}
+.update-list .uname{font-size:13.5px;color:var(--text)}
+.update-list .uname b{font-weight:600}
+.update-list .usum{font-size:12.5px;color:var(--text-2);margin-top:3px}
+.update-list time{margin-left:auto;font-size:11.5px;color:var(--text-3);flex:none;padding-left:10px;white-space:nowrap}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:11px}
+.cat-item{
+  display:flex;flex-direction:column;gap:5px;
+  padding:14px 15px;border-radius:var(--radius-sm);
+  background:var(--panel);border:1px solid var(--line);transition:.18s;
+}
+.cat-item:hover{border-color:var(--violet);background:var(--panel-2);transform:translateY(-2px)}
+.cat-item .cn{font-size:14px;font-weight:600}
+.cat-item .cd{font-size:11.5px;color:var(--text-3)}
+.cat-item .cnum{font-size:11px;color:var(--accent);margin-top:2px}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;font-size:14.5px;color:var(--text-2);
+}
+.deep h3{
+  font-size:15.5px;color:var(--text);margin:20px 0 9px;
+  padding-left:11px;position:relative;
+}
+.deep h3:first-child{margin-top:0}
+.deep h3::before{
+  content:"";position:absolute;left:0;top:5px;bottom:5px;width:3px;border-radius:2px;
+  background:linear-gradient(180deg,var(--brand),var(--violet));
+}
+.deep p+p{margin-top:10px}
+.deep strong{color:var(--text);font-weight:600}
+.deep ul{margin:9px 0 0;display:flex;flex-direction:column;gap:7px}
+.deep ul li{position:relative;padding-left:16px;font-size:14px}
+.deep ul li::before{
+  content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:2px;
+  background:var(--accent);opacity:.75;
+}
+.deep .quote{
+  margin-top:16px;padding:14px 16px;border-radius:10px;
+  background:rgba(139,124,255,.09);border-left:3px solid var(--violet);
+  font-size:13.5px;color:#c8c3f5;
+}
+
+/* 体验指南 步骤 */
+.steps{counter-reset:st;display:grid;gap:12px}
+.step{
+  counter-increment:st;display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:15px 17px;align-items:start;
+}
+.step::before{
+  content:counter(st,decimal-leading-zero);
+  font-size:15px;font-weight:800;color:var(--brand);letter-spacing:.5px;
+  font-variant-numeric:tabular-nums;padding-top:1px;
+}
+.step h3{font-size:14.5px;margin-bottom:5px}
+.step p{font-size:13px;color:var(--text-2);line-height:1.65}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:9px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  overflow:hidden;transition:.18s;
+}
+.faq details[open]{border-color:rgba(255,90,122,.4);background:var(--panel-2)}
+.faq summary{
+  padding:13px 17px;font-size:14px;font-weight:600;cursor:pointer;
+  display:flex;align-items:center;gap:10px;list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:none;width:18px;height:18px;display:grid;place-items:center;
+  border-radius:5px;background:rgba(255,90,122,.16);color:var(--brand);
+  font-size:13px;font-weight:700;transition:.2s;
+}
+.faq details[open] summary::before{content:"–";background:rgba(61,218,215,.16);color:var(--accent)}
+.faq .ans{padding:0 17px 15px 45px;font-size:13.2px;color:var(--text-2);line-height:1.7}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 15px;display:flex;flex-direction:column;gap:7px;
+}
+.cmt .ch{display:flex;align-items:center;gap:9px}
+.cmt .av{
+  width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:11.5px;font-weight:700;color:#12131a;
+}
+.cmt .cn{font-size:12.5px;color:var(--text);font-weight:600}
+.cmt .ct{font-size:10.5px;color:var(--text-3);margin-left:auto}
+.cmt .cc{font-size:12.8px;color:var(--text-2);line-height:1.65}
+.cmt .cc b{color:var(--accent);font-weight:600}
+
+/* 资讯 */
+.news{display:flex;flex-direction:column;gap:1px;background:var(--line);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.news-item{
+  display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;
+  background:var(--panel);padding:14px 16px;transition:.16s;align-items:center;
+}
+.news-item:hover{background:var(--panel-2)}
+.news-item img{width:104px;height:70px;object-fit:cover;border-radius:8px}
+.news-item h3{font-size:14px;margin-bottom:4px;line-height:1.45}
+.news-item p{font-size:12.5px;color:var(--text-2);line-height:1.6}
+.news-item .nd{font-size:11px;color:var(--text-3);margin-top:5px;font-variant-numeric:tabular-nums}
+@media(max-width:520px){
+  .news-item{grid-template-columns:74px minmax(0,1fr)}
+  .news-item img{width:74px;height:58px}
+}
+
+/* 标签索引 */
+.index-tags{display:flex;flex-wrap:wrap;gap:8px}
+.index-tags a{
+  font-size:12.8px;padding:7px 13px;border-radius:20px;
+  background:var(--panel);border:1px solid var(--line);color:var(--text-2);
+  transition:.16s;
+}
+.index-tags a:hover{border-color:var(--brand);color:var(--brand);background:rgba(255,90,122,.07)}
+.index-tags a span{color:var(--text-3);font-size:11px;margin-left:5px}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:26px}
+.timeline::before{
+  content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--violet),var(--accent));
+  opacity:.45;border-radius:2px;
+}
+.tl-item{position:relative;padding:0 0 18px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-24px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--brand);
+}
+.tl-item:nth-child(even)::before{border-color:var(--violet)}
+.tl-time{font-size:11.5px;color:var(--brand-2);letter-spacing:.6px;font-variant-numeric:tabular-nums}
+.tl-item h3{font-size:14px;margin:3px 0 4px}
+.tl-item p{font-size:12.8px;color:var(--text-2);line-height:1.62}
+
+/* 页尾 */
+.footer{
+  border-top:1px solid var(--line);
+  background:linear-gradient(180deg,#111219,#0b0c11);
+  margin-top:20px;
+}
+.footer-inner{max-width:1440px;margin:0 auto;padding:40px 20px 26px}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:28px;margin-bottom:30px}
+.footer-brand .bn{font-size:16px;font-weight:800;margin-top:10px}
+.footer-brand p{font-size:12.8px;color:var(--text-3);margin-top:8px;max-width:280px;line-height:1.7}
+.footer-col h4{font-size:12px;letter-spacing:1.4px;color:var(--text-3);margin-bottom:12px;text-transform:uppercase}
+.footer-col ul{display:flex;flex-direction:column;gap:8px}
+.footer-col a{font-size:13px;color:var(--text-2);transition:.16s}
+.footer-col a:hover{color:var(--brand)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.06);padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;
+  font-size:11.8px;color:var(--text-3);
+}
+.footer-bottom .note{flex:1;min-width:220px;line-height:1.7}
+@media(max-width:860px){
+  .footer-top{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+  .footer-top{grid-template-columns:1fr;gap:22px}
+}
+
+/* 锚点偏移 */
+[id]{scroll-margin-top:calc(var(--header-h) + var(--notice-h) + 14px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice" role="status" aria-live="polite">
+    <span class="dot" aria-hidden="true"></span>
+    <b>本周新增 12 支首发短片</b>
+    <span class="sep">·</span>
+    <span>《南方雨信》导演剪辑版已上线</span>
+    <span class="sep">·</span>
+    <span>冬季新歌短片档 11 月 30 日开启</span>
+    <a class="nt-link" href="#updates">查看更新</a>
+  </div>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="庥花豆mv媒体在线首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff5a7a"/>
+            <stop offset="0.55" stop-color="#ffb35c"/>
+            <stop offset="1" stop-color="#8b7cff"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="6" width="36" height="28" rx="8" fill="none" stroke="url(#lg1)" stroke-width="2.4"/>
+        <path d="M16 14.5 L27 20 L16 25.5 Z" fill="url(#lg1)"/>
+        <circle cx="31.5" cy="11" r="2.4" fill="#3ddad7"/>
+      </svg>
+      <span class="brand-text">
+        <span class="bn">庥花豆mv媒体在线</span>
+        <span class="bs">MV MEDIA ONLINE</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#featured">首发短片</a>
+      <a href="#updates">更新动态</a>
+      <a href="#category">类型频道</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="hd-actions">
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="搜索短片/歌手/类型" aria-label="站内内容搜索">
+        <span class="sicon" aria-hidden="true">⌕</span>
+      </div>
+      <a class="btn-ghost" href="#rank">播放榜单</a>
+      <a class="btn-solid" href="#featured">开始观看</a>
+    </div>
+  </header>
+</div>
+<div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+
+<div class="shell" id="top">
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-kicker">华语音乐影像 · 首发与收藏</span>
+        <h1 id="heroTitle">庥花豆mv媒体在线</h1>
+        <p class="hero-desc">
+          聚合华语新歌音乐短片的<strong>首发与二创整理</strong>：首发预告、正片短片、导演剪辑版、幕后花絮与现场直拍，按类型、歌手、情绪场景归类，方便你快速判断一支短片值不值得看完。
+        </p>
+        <div class="hero-cta">
+          <a class="btn-solid" href="#featured">浏览本周首发</a>
+          <a class="btn-ghost" href="#guide">观看顺序建议</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">1,860+</span><span class="lbl">收录音乐短片</span></div>
+          <div><span class="num">42</span><span class="lbl">本周新增条目</span></div>
+          <div><span class="num">9</span><span class="lbl">类型频道</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 300 300" role="presentation">
+          <defs>
+            <linearGradient id="hv1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff5a7a" stop-opacity=".95"/>
+              <stop offset="1" stop-color="#8b7cff" stop-opacity=".9"/>
+            </linearGradient>
+            <linearGradient id="hv2" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#3ddad7" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#ffb35c" stop-opacity=".85"/>
+            </linearGradient>
+          </defs>
+          <circle cx="150" cy="150" r="118" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1"/>
+          <circle cx="150" cy="150" r="88" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1" stroke-dasharray="4 7"/>
+          <rect x="66" y="86" width="168" height="122" rx="16" fill="rgba(20,22,31,.85)" stroke="url(#hv1)" stroke-width="2"/>
+          <path d="M136 122 L188 147 L136 172 Z" fill="url(#hv2)"/>
+          <rect x="66" y="222" width="88" height="6" rx="3" fill="rgba(255,255,255,.14)"/>
+          <rect x="66" y="234" width="140" height="6" rx="3" fill="rgba(255,255,255,.09)"/>
+          <circle cx="250" cy="96" r="13" fill="url(#hv1)" opacity=".9"/>
+          <circle cx="46" cy="204" r="9" fill="url(#hv2)" opacity=".85"/>
+          <g stroke="url(#hv2)" stroke-width="2" stroke-linecap="round" opacity=".8">
+            <path d="M236 66 v14"/><path d="M229 73 h14"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="layout">
+    <!-- 左频道栏 -->
+    <aside class="channel-col">
+      <div class="side-card">
+        <div class="side-title">类型频道</div>
+        <ul class="ch-list">
+          <li><a href="#category">叙事剧情 MV<span class="cnt">312</span></a></li>
+          <li><a href="#category">国风器乐<span class="cnt">186</span></a></li>
+          <li><a href="#category" class="hot">城市情绪<span class="cnt">241</span></a></li>
+          <li><a href="#category">电子实验<span class="cnt">97</span></a></li>
+          <li><a href="#category">乐队现场<span class="cnt">134</span></a></li>
+          <li><a href="#category">说唱叙事<span class="cnt">158</span></a></li>
+          <li><a href="#category">民谣手拍<span class="cnt">112</span></a></li>
+          <li><a href="#category">导演剪辑版<span class="cnt">76</span></a></li>
+          <li><a href="#category">幕后花絮<span class="cnt">205</span></a></li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <div class="side-title">按情绪找片</div>
+        <div class="tag-row" style="gap:7px">
+          <a class="tag cyan" href="#category">深夜独处</a>
+          <a class="tag" href="#category">通勤循环</a>
+          <a class="tag pink" href="#category">雨天</a>
+          <a class="tag cyan" href="#category">重逢</a>
+          <a class="tag" href="#category">告别</a>
+          <a class="tag pink" href="#category">夏日公路</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main>
+      <!-- 概览 -->
+      <section class="section" id="overview" aria-labelledby="ovTitle">
+        <div class="sec-head">
+          <h2 id="ovTitle">音乐短片领域概览</h2>
+          <span class="sec-note">2026 年 11 月更新</span>
+        </div>
+        <div class="overview">
+          <p>
+            <strong>庥花豆mv媒体在线</strong>关注的是“歌 + 影像”这一独立内容形态。当下的华语音乐短片大致分为四个方向：一是<strong>叙事剧情 MV</strong>，用 4—8 分钟讲完一个有起承转合的故事，常由影视导演跨界拍摄；二是<strong>视觉系短片</strong>，依靠美术、灯光与剪辑节奏，不追求情节，主打氛围；三是<strong>现场与纪实</strong>，包括乐队 live 直拍、录音棚一镜到底、巡演幕后；四是<strong>二创与延伸</strong>，如导演剪辑版、分镜手稿、舞蹈版与器乐重编版。
+          </p>
+          <p>
+            值得留意的具体内容有三类：<span class="hl">冬季新歌短片档</span>集中在 11 月底至 12 月中上线，叙事类占比明显提高；<span class="hl">国风器乐</span>方向今年出现大量实景拍摄，取景地从中式庭院扩展到西北地貌；<span class="hl">导演剪辑版</span>逐渐成为标配，正片 4 分钟的短片往往能剪出 7 分钟以上的完整版本。
+          </p>
+          <p>
+            观看这类内容，判断维度通常不是“好不好听”，而是影像是否给歌曲增加了第二层信息：镜头语言有没有和编曲的段落对齐、叙事是否在副歌处完成情绪转折、美术是否只是堆砌质感。带着这三条去看，选择效率会高很多。
+          </p>
+        </div>
+      </section>
+
+      <!-- 精选内容推荐 -->
+      <section class="section" id="featured" aria-labelledby="ftTitle">
+        <div class="sec-head">
+          <h2 id="ftTitle">本周精选音乐短片</h2>
+          <span class="sec-note">共 9 支 · <a href="#rank">按播放排序</a></span>
+        </div>
+        <div class="card-grid" id="featuredGrid">
+
+          <article class="mv-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/nanfang-yuxin21/400/300" width="400" height="300" loading="lazy" alt="南方雨信音乐短片封面">
+              <span class="badge">导演剪辑版</span>
+              <span class="dur">07:42</span>
+            </div>
+            <div class="body">
+              <h3>南方雨信 · 导演剪辑版</h3>
+              <div class="desc">以一封寄错地址的信串起两段时空，正片删掉的 3 分钟里补上了母亲在站台的完整镜头，副歌处的雨声是现场收音。</div>
+              <div class="tag-row">
+                <span class="tag">叙事剧情</span>
+                <span class="tag cyan">雨天</span>
+                <span class="tag pink">离别</span>
+              </div>
+              <div class="meta"><span class="score">9.1</span><span>导演剪辑</span><span class="hot">本周第 1</span></div>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/qingci-shanshui08/400/300" width="400" height="300" loading="lazy" alt="青瓷山水器乐短片封面">
+              <span class="badge">实景拍摄</span>
+              <span class="dur">05:18</span>
+            </div>
+            <div class="body">
+              <h3>青瓷山水 · 琵琶与鼓</h3>
+              <div class="desc">在龙泉窑址实景拍摄，全片只有两次剪辑点，琵琶轮指与窑火升腾同步，结尾一镜从窑口推到山脊。</div>
+              <div class="tag-row">
+                <span class="tag">国风器乐</span>
+                <span class="tag cyan">实景</span>
+                <span class="tag">一镜到底</span>
+              </div>
+              <div class="meta"><span class="score">8.8</span><span>器乐短片</span><span class="hot">收藏 2.1万</span></div>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/lingchen-dianti33/400/300" width="400" height="300" loading="lazy" alt="凌晨三点的电梯音乐短片封面">
+              <span class="badge">城市情绪</span>
+              <span class="dur">04:06</span>
+            </div>
+            <div class="body">
+              <h3>凌晨三点的电梯</h3>
+              <div class="desc">全片发生在同一部电梯里，主角每上一层就换一套衣服，用服化道表达时间感，成本极低但结构巧妙。</div>
+              <div class="tag-row">
+                <span class="tag pink">深夜独处</span>
+                <span class="tag">都市</span>
+                <span class="tag cyan">低成本</span>
+              </div>
+              <div class="meta"><span class="score">8.4</span><span>情绪短片</span><span class="hot">讨论 3.4千</span></div>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/tielu-changye57/400/300" width="400" height="300" loading="lazy" alt="铁路长夜乐队现场短片封面">
+              <span class="badge">现场直拍</span>
+              <span class="dur">06:20</span>
+            </div>
+            <div class="body">
+              <h3>铁路长夜 · 巡演现场版</h3>
+              <div class="desc">收录在货运站仓库的专场，三机位无补光，鼓组回声是场地自带的，能看到主唱在第二段忘词后临场改词。</div>
+              <div class="tag-row">
+                <span class="tag">乐队现场</span>
+                <span class="tag cyan">无补光</span>
+                <span class="tag pink">Live</span>
+              </div>
+              <div class="meta"><span class="score">8.9</span><span>现场收录</span><span class="hot">本周第 3</span></div>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/dianzi-fengbao12/400/300" width="400" height="300" loading="lazy" alt="电子风暴实验短片封面">
+              <span class="badge">电子实验</span>
+              <span class="dur">03:48</span>
+            </div>
+            <div class="body">
+              <h3>电子风暴 · 数据残影</h3>
+              <div class="desc">用 CRT 显示器与老式投影做画面，全程无 CG，靠物理信号干扰制造故障感，适合在高音量下观看。</div>
+              <div class="tag-row">
+                <span class="tag">电子实验</span>
+                <span class="tag cyan">实拍特效</span>
+                <span class="tag">故障美学</span>
+              </div>
+              <div class="meta"><span class="score">8.2</span><span>视觉实验</span><span class="hot">收藏 9千</span></div>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/shubao-jietou44/400/300" width="400" height="300" loading="lazy" alt="书包与街头说唱短片封面">
+              <span class="badge">说唱叙事</span>
+              <span class="dur">04:52</span>
+            </div>
+            <div class="body">
+              <h3>书包与街头</h3>
+              <div class="desc">一条长镜头跟着主角走过三所学校门口，歌词里提到的每个地名都真实存在，片尾有被摄者本人的采访片段。</div>
+              <div class="tag-row">
+                <span class="tag">说唱叙事</span>
+                <span class="tag pink">成长</span>
+                <span class="tag cyan">长镜头</span>
+              </div>
+              <div class="meta"><span class="score">8.6</span><span>叙事短片</span><span class="hot">讨论 5.2千</span></div>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/muyao-shoupai29/400/300" width="400" height="300" loading="lazy" alt="木谣手拍民谣短片封面">
+              <span class="badge">民谣手拍</span>
+              <span class="dur">05:05</span>
+            </div>
+            <div class="body">
+              <h3>木谣 · 手拍录音棚</h3>
+              <div class="desc">录音棚一镜到底，全曲只用手鼓和跺脚打拍子，镜头在乐手之间缓慢横移，能看清每个人的呼吸节奏。</div>
+              <div class="tag-row">
+                <span class="tag">民谣手拍</span>
+                <span class="tag cyan">一镜到底</span>
+                <span class="tag">录音棚</span>
+              </div>
+              <div class="meta"><span class="score">8.5</span><span>棚拍收录</span><span class="hot">收藏 1.4万</span></div>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/xiawu-gonglu66/400/300" width="400" height="300" loading="lazy" alt="下午四点公路音乐短片封面">
+              <span class="badge">城市情绪</span>
+              <span class="dur">04:31</span>
+            </div>
+            <div class="body">
+              <h3>下午四点的公路</h3>
+              <div class="desc">全程在行驶的车内拍摄，窗外景别不断变化但人物不动，靠自然光从午后过渡到黄昏完成时间推进。</div>
+              <div class="tag-row">
+                <span class="tag pink">夏日公路</span>
+                <span class="tag">自然光</span>
+                <span class="tag cyan">公路片</span>
+              </div>
+              <div class="meta"><span class="score">8.3</span><span>情绪短片</span><span class="hot">本周第 6</span></div>
+            </div>
+          </article>
+
+          <article class="mv-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/fenjing-shougao71/400/300" width="400" height="300" loading="lazy" alt="分镜手稿幕后花絮封面">
+              <span class="badge">幕后花絮</span>
+              <span class="dur">09:14</span>
+            </div>
+            <div class="body">
+              <h3>分镜手稿 · 从纸面到成片</h3>
+              <div class="desc">把 46 张手绘分镜与最终画面逐格对照，能看到三场戏因为天气被迫改拍，以及预算削减后删掉的段落。</div>
+              <div class="tag-row">
+                <span class="tag">幕后花絮</span>
+                <span class="tag cyan">分镜</span>
+                <span class="tag">幕后</span>
+              </div>
+              <div class="meta"><span class="score">9.0</span><span>纪录片</span><span class="hot">讨论 2.8千</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 最新更新 -->
+      <section class="section" id="updates" aria-labelledby="upTitle">
+        <div class="sec-head">
+          <h2 id="upTitle">最新更新与上线动态</h2>
+          <span class="sec-note">11 月 27 日 — 11 月 29 日</span>
+        </div>
+        <ul class="update-list">
+          <li>
+            <span class="ut new">新上线</span>
+            <div style="flex:1;min-width:0">
+              <div class="uname"><b>《南方雨信》导演剪辑版</b> 已上线</div>
+              <div class="usum">比正片多 3 分 12 秒，补完站台告别与结尾信纸特写。</div>
+            </div>
+            <time>11-29</time>
+          </li>
+          <li>
+            <span class="ut new">新上线</span>
+            <div style="flex:1;min-width:0">
+              <div class="uname"><b>《青瓷山水》4K 修复版</b> 已上线</div>
+              <div class="usum">窑火段落的暗部细节重新调色，器乐部分换成无损音轨。</div>
+            </div>
+            <time>11-29</time>
+          </li>
+          <li>
+            <span class="ut">预告</span>
+            <div style="flex:1;min-width:0">
+              <div class="uname"><b>冬季新歌短片档</b> 11 月 30 日开启</div>
+              <div class="usum">首日上线 6 支，叙事类占 4 支，含两支跨城取景作品。</div>
+            </div>
+            <time>11-28</time>
+          </li>
+          <li>
+            <span class="ut">分集</span>
+            <div style="flex:1;min-width:0">
+              <div class="uname"><b>《铁路长夜》巡演纪录片</b> 第 4 集上线</div>
+              <div class="usum">本集讲鼓手换镲片的细节，含仓库场地声学测试片段。</div>
+            </div>
+            <time>11-28</time>
+          </li>
+          <li>
+            <span class="ut">规则</span>
+            <div style="flex:1;min-width:0">
+              <div class="uname"><b>导演剪辑版标注规则</b> 调整</div>
+              <div class="usum">新增“时长增量”字段，可直接看到比正片多出多少分钟。</div>
+            </div>
+            <time>11-27</time>
+          </li>
+          <li>
+            <span class="ut">直播</span>
+            <div style="flex:1;min-width:0">
+              <div class="uname"><b>《凌晨三点的电梯》主创对谈</b> 今晚 21:00</div>
+              <div class="usum">导演与摄影指导聊低成本拍摄的取舍，可提前提交问题。</div>
+            </div>
+            <time>11-27</time>
+          </li>
+          <li>
+            <span class="ut new">解封</span>
+            <div style="flex:1;min-width:0">
+              <div class="uname"><b>《电子风暴》原始素材</b> 已开放</div>
+              <div class="usum">提供 3 段无剪辑信号干扰素材，可自行二次创作。</div>
+            </div>
+            <time>11-27</time>
+          </li>
+          <li>
+            <span class="ut">专题</span>
+            <div style="flex:1;min-width:0">
+              <div class="uname"><b>“一镜到底华语短片”专题</b> 上线</div>
+              <div class="usum">收录 18 支单镜头作品，标注每支的拍摄难点与时长。</div>
+            </div>
+            <time>11-26</time>
+          </li>
+          <li>
+            <span class="ut">榜单</span>
+            <div style="flex:1;min-width:0">
+              <div class="uname"><b>本周收藏榜</b> 更新</div>
+              <div class="usum">《木谣·手拍录音棚》上升 7 位，进入前三。</div>
+            </div>
+            <time>11-26</time>
+          </li>
+          <li>
+            <span class="ut">下线</span>
+            <div style="flex:1;min-width:0">
+              <div class="uname"><b>《下午四点的公路》旧版</b> 已下架</div>
+              <div class="usum">由新版调色版本替代，播放进度与收藏不受影响。</div>
+            </div>
+            <time>11-25</time>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 分类入口 -->
+      <section class="section" id="category" aria-labelledby="catTitle">
+        <div class="sec-head">
+          <h2 id="catTitle">按类型找短片</h2>
+          <span class="sec-note">9 个频道 · 持续补充</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="#featured"><span class="cn">叙事剧情 MV</span><span class="cd">有完整故事线，4—8 分钟</span><span class="cnum">312 支</span></a>
+          <a class="cat-item" href="#featured"><span class="cn">国风器乐</span><span class="cd">民乐、实景、长镜头</span><span class="cnum">186 支</span></a>
+          <a class="cat-item" href="#featured"><span class="cn">城市情绪</span><span class="cd">都市夜景、通勤、独处</span><span class="cnum">241 支</span></a>
+          <a class="cat-item" href="#featured"><span class="cn">电子实验</span><span class="cd">故障美学、实拍特效</span><span class="cnum">97 支</span></a>
+          <a class="cat-item" href="#featured"><span class="cn">乐队现场</span><span class="cd">仓库、Livehouse 直拍</span><span class="cnum">134 支</span></a>
+          <a class="cat-item" href="#featured"><span class="cn">说唱叙事</span><span class="cd">城市地理、成长线索</span><span class="cnum">158 支</span></a>
+          <a class="cat-item" href="#featured"><span class="cn">民谣手拍</span><span class="cd">录音棚、原声、呼吸感</span><span class="cnum">112 支</span></a>
+          <a class="cat-item" href="#featured"><span class="cn">导演剪辑版</span><span class="cd">比正片更长的完整版本</span><span class="cnum">76 支</span></a>
+          <a class="cat-item" href="#featured"><span class="cn">幕后花絮</span><span class="cd">分镜、勘景、改拍记录</span><span class="cnum">205 支</span></a>
+        </div>
+      </section>
+
+      <!-- 深度解析 -->
+      <section class="section" id="deep" aria-labelledby="deepTitle">
+        <div class="sec-head">
+          <h2 id="deepTitle">深度解析：一支音乐短片好在哪里</h2>
+          <span class="sec-note">叙事类与视觉类分开看</span>
+        </div>
+        <div class="deep">
+          <h3>叙事剧情 MV 与视觉系短片的核心差异</h3>
+          <p>
+            叙事类短片必须回答“人物想要什么、阻碍是什么、最后有没有变化”，三个问题缺一个就会显得像加长版广告。视觉系短片则不需要人物目标，它靠画面与编曲的<strong>段落对齐</strong>成立：主歌给空白与留白，预副歌加信息密度，副歌给一次视觉爆发。判断时先分清这支片子属于哪一类，再看它有没有做到本分。
+          </p>
+          <p>
+            以《南方雨信》为例，它的叙事是完整的，但真正的加分项在副歌：雨声从环境音切换成节奏层，人物动作与鼓点同步，这是把音乐当作叙事工具而不是背景。
+          </p>
+
+          <h3>判断一支短片值不值得花时间的三条标准</h3>
+          <ul>
+            <li><strong>镜头是否只服务气氛：</strong>如果每 2 秒切一次空镜堆质感，却没有一个镜头承载信息，通常 2 分钟就能看完，不必追完整版。</li>
+            <li><strong>剪辑点与编曲是否对齐：</strong>重点看副歌进入、桥段转调两个位置，画面有没有跟着变化。</li>
+            <li><strong>导演剪辑版是否真的增加内容：</strong>看时长增量与新增场景，而不是只看分辨率提升。</li>
+          </ul>
+
+          <h3>国风器乐短片的实景趋势</h3>
+          <p>
+            《青瓷山水》这类作品的价值在于“场地即乐器”。窑火、水声、山风都是现场收音的一部分，与录音棚内录制的器乐版本听感完全不同。观察时可以留意两点：一是环境声有没有被压掉，二是镜头移动速度是否与曲速匹配。实景拍摄的成本高，但一旦成立，重复观看价值远高于纯棚拍。
+          </p>
+
+          <h3>现场直拍为什么比精剪版更耐看</h3>
+          <p>
+            《铁路长夜》的仓库专场没有补光，鼓组回声是场地自带的，忘词后临场改词的部分被完整保留。这类内容的信息量在于<strong>不可复制性</strong>——同一首歌在不同场地会有不同的声学反应。想比较一支乐队的真实水平，现场直拍比录音室版本更可靠。
+          </p>
+
+          <div class="quote">
+            一句话总结：叙事类看结构是否闭合，视觉类看画面与编曲是否咬合，现场类看有没有保留意外。三条标准分开用，比笼统地说“拍得好”有用得多。
+          </div>
+        </div>
+      </section>
+
+      <!-- 体验指南 -->
+      <section class="section" id="guide" aria-labelledby="gdTitle">
+        <div class="sec-head">
+          <h2 id="gdTitle">观看顺序与选择路径</h2>
+          <span class="sec-note">第一次来建议这样看</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div>
+              <h3>先按情绪定方向，不按歌手定方向</h3>
+              <p>如果只是想找背景影像，从“城市情绪”或“电子实验”进入，3—5 分钟一支，不需要投入连续注意力。想被故事抓住，再去看叙事剧情 MV。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div>
+              <h3>先看正片，再看导演剪辑版</h3>
+              <p>正片是面向传播的版本，节奏更紧；导演剪辑版补的是人物动机与场景完整性。先看正片建立印象，再看加长版才不会觉得拖沓。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div>
+              <h3>同类条目横向比较，只看两个位置</h3>
+              <p>比较两支同类型短片时，直接看副歌进入点和结尾 30 秒。前者看导演怎么处理情绪爆发，后者看有没有收住，这两处最能拉开差距。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div>
+              <h3>把幕后花絮当第二遍观看</h3>
+              <p>喜欢一支片子之后再看分镜与勘景记录，会重新理解某些镜头的取舍。预算削减、天气改拍这类信息，往往比成片本身更能说明创作难度。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq" aria-labelledby="faqTitle">
+        <div class="sec-head">
+          <h2 id="faqTitle">常见问题</h2>
+          <span class="sec-note">围绕观看与判断</span>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>叙事剧情 MV 一般多久更新一次？</summary>
+            <div class="ans">没有固定周期。华语叙事类短片通常跟着发歌节奏走，集中在每年 3—4 月与 11—12 月两个档期，单月能上新十几支；平峰期一周可能只有两三支。想追新的话，盯住冬季新歌短片档这类集中上线的时间段效率最高。</div>
+          </details>
+          <details>
+            <summary>导演剪辑版和正片到底有什么区别？</summary>
+            <div class="ans">主要差在时长与人物动机。正片为适配传播会压缩到 3—5 分钟，导演剪辑版常补回被删的对话、环境镜头和结尾延伸，时长增量一般在 1—4 分钟。判断值不值得看，先看增量时长和新增场景说明，只提升分辨率的不算真正加长。</div>
+          </details>
+          <details>
+            <summary>第一次接触音乐短片，从哪一支开始看比较好？</summary>
+            <div class="ans">建议从结构清晰的叙事类入手，比如《南方雨信》导演剪辑版，故事完整、镜头语言不晦涩。如果更在意画面感，可以先看《青瓷山水》这类实景器乐短片，5 分钟左右，信息密度不高，容易进入状态。</div>
+          </details>
+          <details>
+            <summary>国风器乐短片和普通古风 MV 有什么不同？</summary>
+            <div class="ans">国风器乐短片以乐器演奏为主体，画面服务于声音，常见实景收音与长镜头；古风 MV 更偏向人物造型与服化道展示，演奏往往是摆拍。区分方法很简单：看画面里乐器有没有真的在发声，以及环境声是否保留。</div>
+          </details>
+          <details>
+            <summary>现场直拍和精剪版现场，哪个更值得看？</summary>
+            <div class="ans">想看真实水平选直拍。精剪版会修补走音、替换音轨、插入多机位切换，观感更顺但信息被过滤。直拍保留了忘词、改词、设备故障这些意外，反而更能判断乐队的临场能力。</div>
+          </details>
+          <details>
+            <summary>一支音乐短片通常多长比较合适？</summary>
+            <div class="ans">叙事类 4—8 分钟是常见区间，短于 3 分钟很难完成完整故事，长于 10 分钟则容易在中段失去节奏。视觉系与现场类 3—6 分钟最舒适。超过 9 分钟的幕后纪录片属于另一种内容类型，观看预期要相应调整。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 用户评论 -->
+      <section class="section" id="comments" aria-labelledby="cmTitle">
+        <div class="sec-head">
+          <h2 id="cmTitle">观众评论</h2>
+          <span class="sec-note">16 条 · 来自短片讨论区</span>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="ch"><span class="av" style="background:#ff9db1">林</span><span class="cn">林间小满</span><time class="ct">11-29</time></div><p class="cc">《南方雨信》加长的那三分钟太值了，站台那段一补上，前面所有铺垫都成立了。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#8cebe9">陈</span><span class="cn">陈默的耳机</span><time class="ct">11-29</time></div><p class="cc">《青瓷山水》建议戴耳机看，窑火那段的低频是真的现场收的，手机外放完全听不出来。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#b9b0ff">周</span><span class="cn">周末不加班</span><time class="ct">11-28</time></div><p class="cc">《凌晨三点的电梯》成本看着不高，但换衣服表达时间这个点子挺聪明，比堆特效强。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#ffb35c">阿</span><span class="cn">阿岚在听歌</span><time class="ct">11-28</time></div><p class="cc">《铁路长夜》忘词那段居然没剪，反而觉得真实。现在现场版修得太干净了。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#ff9db1">苏</span><span class="cn">苏打水不加冰</span><time class="ct">11-28</time></div><p class="cc">《电子风暴》看了一半就关了，故障美学有点过，画面闪得眼睛累，不适合我。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#8cebe9">何</span><span class="cn">何须问归期</span><time class="ct">11-28</time></div><p class="cc">《书包与街头》那条长镜头很稳，走过三所学校门口的时候我一下就想起自己高中。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#b9b0ff">许</span><span class="cn">许愿不熬夜</span><time class="ct">11-27</time></div><p class="cc">《木谣》手拍那段录音棚版本好听，跺脚的声音和鼓点完全对得上，看得很舒服。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#ffb35c">罗</span><span class="cn">罗盘向南</span><time class="ct">11-27</time></div><p class="cc">《下午四点的公路》换新版之后色调好多了，之前那版有点发灰。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#ff9db1">唐</span><span class="cn">糖炒栗子壳</span><time class="ct">11-27</time></div><p class="cc">分镜手稿那支幕后真的好看，46 张分镜逐格对照，能看出导演改了多少次。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#8cebe9">沈</span><span class="cn">沈舟渡口</span><time class="ct">11-27</time></div><p class="cc">想问下《青瓷山水》的取景地具体在哪，片尾字幕只写了龙泉，没写窑址名字。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#b9b0ff">叶</span><span class="cn">叶落知秋吧</span><time class="ct">11-26</time></div><p class="cc">一镜到底那个专题做得不错，18 支里我看了 9 支，长镜头最难的是收音。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#ffb35c">高</span><span class="cn">高架桥下</span><time class="ct">11-26</time></div><p class="cc">说唱叙事类最近有点同质化，都在讲成长，希望多点别的主题。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#ff9db1">杜</span><span class="cn">杜若蘅芜</span><time class="ct">11-26</time></div><p class="cc">冬季档预告里有两支跨城取景的，看剧照质感不错，期待 30 号。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#8cebe9">程</span><span class="cn">程序员的耳机</span><time class="ct">11-25</time></div><p class="cc">电子实验那类素材开放下载挺好，我拿去做过一次混剪，信号干扰的画面很好用。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#b9b0ff">尹</span><span class="cn">尹家三丫头</span><time class="ct">11-25</time></div><p class="cc">《南方雨信》正片反而没看懂，加长版才理清两段时空的关系，剪辑顺序影响挺大。</p></div>
+          <div class="cmt"><div class="ch"><span class="av" style="background:#ffb35c">孟</span><span class="cn">孟夏草木长</span><time class="ct">11-25</time></div><p class="cc">建议现场类多一点，叙事类现在有点饱和了，我最近只看直拍。</p></div>
+        </div>
+      </section>
+
+      <!-- 相关资讯 -->
+      <section class="section" id="news" aria-labelledby="nwTitle">
+        <div class="sec-head">
+          <h2 id="nwTitle">相关资讯</h2>
+          <span class="sec-note">11 月下旬</span>
+        </div>
+        <div class="news">
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/zixun-dongji08/600/400" width="600" height="400" loading="lazy" alt="冬季新歌短片档定档资讯配图">
+            <div>
+              <h3>冬季新歌短片档定档：11 月 30 日起 6 支首发</h3>
+              <p>叙事类占 4 支，其中两支为跨城取景，制作周期均超过三个月。</p>
+              <div class="nd">2026-11-29</div>
+            </div>
+          </a>
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/zixun-daoyan15/600/400" width="600" height="400" loading="lazy" alt="导演剪辑版标注规则调整配图">
+            <div>
+              <h3>导演剪辑版新增“时长增量”标注</h3>
+              <p>观众可直接看到加长版比正片多出多少分钟，避免只提升分辨率的版本被误标。</p>
+              <div class="nd">2026-11-27</div>
+            </div>
+          </a>
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/zixun-guofeng23/600/400" width="600" height="400" loading="lazy" alt="国风器乐实景拍摄趋势配图">
+            <div>
+              <h3>国风器乐短片转向实景：西北地貌成新取景热点</h3>
+              <p>今年已有 11 支器乐短片在西北实景拍摄，环境收音成为区分作品水准的关键。</p>
+              <div class="nd">2026-11-26</div>
+            </div>
+          </a>
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/zixun-yijing31/600/400" width="600" height="400" loading="lazy" alt="一镜到底专题上线配图">
+            <div>
+              <h3>“一镜到底华语短片”专题上线，收录 18 支单镜头作品</h3>
+              <p>每支标注拍摄难点与镜头时长，最长一支连续拍摄 6 分 40 秒。</p>
+              <div class="nd">2026-11-26</div>
+            </div>
+          </a>
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/zixun-shoupai44/600/400" width="600" height="400" loading="lazy" alt="手拍民谣录音棚版本讨论配图">
+            <div>
+              <h3>手拍民谣热度上升，《木谣》录音棚版进入收藏榜前三</h3>
+              <p>无节拍器、全靠手鼓与跺脚对齐的录制方式，成为近期讨论焦点。</p>
+              <div class="nd">2026-11-25</div>
+            </div>
+          </a>
+          <a class="news-item" href="#news">
+            <img src="https://picsum.photos/seed/zixun-xianchang52/600/400" width="600" height="400" loading="lazy" alt="乐队现场直拍讨论配图">
+            <div>
+              <h3>现场直拍讨论升温：观众更在意是否保留失误</h3>
+              <p>多支乐队在新发布的仓库专场中选择不修音，评论区围绕“真实感”展开讨论。</p>
+              <div class="nd">2026-11-24</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 相关推荐 -->
+      <section class="section" id="related" aria-labelledby="rlTitle">
+        <div class="sec-head">
+          <h2 id="rlTitle">延伸方向与相关推荐</h2>
+          <span class="sec-note">按创作与观看视角</span>
+        </div>
+        <div class="index-tags">
+          <a href="#deep">分镜手稿对照<span>46 张</span></a>
+          <a href="#deep">环境收音短片<span>29 支</span></a>
+          <a href="#featured">一镜到底拍摄<span>18 支</span></a>
+          <a href="#featured">低成本高完成度<span>34 支</span></a>
+          <a href="#guide">副歌情绪转折<span>方法</span></a>
+          <a href="#category">现场不修音<span>41 支</span></a>
+          <a href="#category">实景器乐<span>63 支</span></a>
+          <a href="#deep">跨城取景作品<span>12 支</span></a>
+        </div>
+      </section>
+
+      <!-- 榜单 -->
+      <section class="section" id="rank-main" aria-labelledby="rkTitle">
+        <div class="sec-head">
+          <h2 id="rkTitle">本周播放榜单</h2>
+          <span class="sec-note">按完整播放率统计</span>
+        </div>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-time">TOP 1 · 完整播放率 82%</div>
+            <h3>南方雨信 · 导演剪辑版</h3>
+            <p>加长版上线两天即登顶，观众在站台段落的重看比例最高。</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-time">TOP 2 · 完整播放率 79%</div>
+            <h3>青瓷山水 · 琵琶与鼓</h3>
+            <p>4K 修复版上线后播放回升，器乐类罕见进入前二。</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-time">TOP 3 · 完整播放率 74%</div>
+            <h3>铁路长夜 · 巡演现场版</h3>
+            <p>仓库场地的鼓组回声成为讨论焦点，Live 类排名最高的一支。</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-time">TOP 4 · 完整播放率 71%</div>
+            <h3>书包与街头</h3>
+            <p>长镜头段落被多次截取传播，带动正片播放。</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-time">TOP 5 · 完整播放率 68%</div>
+            <h3>分镜手稿 · 从纸面到成片</h3>
+            <p>幕后类排名最高，观众平均观看时长接近片长九成。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 右侧辅助栏 -->
+    <aside class="aside-col">
+      <div class="side-card" id="rank">
+        <div class="side-title">实时播放榜</div>
+        <ol class="rank-list">
+          <li><div><div class="rk-name">南方雨信 · 导演剪辑版</div><div class="rk-meta">叙事剧情 · 9.1</div></div></li>
+          <li><div><div class="rk-name">青瓷山水 · 琵琶与鼓</div><div class="rk-meta">国风器乐 · 8.8</div></div></li>
+          <li><div><div class="rk-name">铁路长夜 · 巡演现场</div><div class="rk-meta">乐队现场 · 8.9</div></div></li>
+          <li><div><div class="rk-name">书包与街头</div><div class="rk-meta">说唱叙事 · 8.6</div></div></li>
+          <li><div><div class="rk-name">分镜手稿 · 幕后记录</div><div class="rk-meta">幕后花絮 · 9.0</div></div></li>
+          <li><div><div class="rk-name">木谣 · 手拍录音棚</div><div class="rk-meta">民谣手拍 · 8.5</div></div></li>
+          <li><div><div class="rk-name">凌晨三点的电梯</div><div class="rk-meta">城市情绪 · 8.4</div></div></li>
+        </ol>
+      </div>
+      <div class="side-card">
+        <div class="side-title">今日更新流</div>
+        <ul class="feed">
+          <li><span class="dot"></span><span class="ft"><b>南方雨信</b> 导演剪辑版上线</span><time>09:20</time></li>
+          <li><span class="dot"></span><span class="ft"><b>青瓷山水</b> 4K 修复版开放</span><time>10:05</time></li>
+          <li><span class="dot"></span><span class="ft"><b>冬季新歌档</b> 上线倒计时 1 天</span><time>11:40</time></li>
+          <li><span class="dot"></span><span class="ft"><b>铁路长夜</b> 纪录片第 4 集</span><time>14:12</time></li>
+          <li><span class="dot"></span><span class="ft"><b>电子风暴</b> 原始素材解封</span><time>16:30</time></li>
+          <li><span class="dot"></span><span class="ft"><b>主创对谈</b> 今晚 21:00 开播</span><time>18:00</time></li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <div class="side-title">热门标签</div>
+        <div class="tag-row">
+          <a class="tag pink" href="#featured">导演剪辑版</a>
+          <a class="tag cyan" href="#featured">一镜到底</a>
+          <a class="tag" href="#featured">实景收音</a>
+          <a class="tag cyan" href="#featured">现场直拍</a>
+          <a class="tag pink" href="#featured">低成本拍摄</a>
+          <a class="tag" href="#featured">分镜对照</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="2" y="6" width="36" height="28" rx="8" fill="none" stroke="#ff5a7a" stroke-width="2.4"/>
+          <path d="M16 14.5 L27 20 L16 25.5 Z" fill="#ffb35c"/>
+        </svg>
+        <div class="bn">庥花豆mv媒体在线</div>
+        <p>专注华语音乐短片的收录与整理，覆盖首发、导演剪辑版、幕后花絮与现场直拍，服务愿意为影像投入时间的乐迷。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#featured">叙事剧情 MV</a></li>
+          <li><a href="#featured">国风器乐</a></li>
+          <li><a href="#featured">城市情绪</a></li>
+          <li><a href="#featured">乐队现场</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>观看参考</h4>
+        <ul>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#guide">观看顺序建议</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#rank-main">本周播放榜</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>社区与更新</h4>
+        <ul>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#comments">观众评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="note">本站内容条目、评分、播放数据均为示例信息，用于呈现页面结构；短片版权归各出品方与创作者所有。</span>
+      <span>© 2026 庥花豆mv媒体在线</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('searchInput');
+  var fb = document.getElementById('searchFeedback');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featuredGrid .mv-card'));
+  var lists = Array.prototype.slice.call(document.querySelectorAll('.update-list li, .cat-item'));
+
+  function norm(s){ return (s||'').toLowerCase().replace(/\s+/g,''); }
+
+  function run(){
+    var q = norm(input.value);
+    var hits = 0;
+    cards.forEach(function(c){
+      var txt = norm(c.textContent);
+      var match = !q || txt.indexOf(q) > -1;
+      c.classList.toggle('is-hidden', !match);
+      if(match && q) hits++;
+    });
+    if(!q){
+      fb.className = 'search-feedback';
+      fb.textContent = '';
+      lists.forEach(function(l){ l.classList.remove('is-hidden'); });
+      return;
+    }
+    lists.forEach(function(l){
+      var t = norm(l.textContent);
+      l.classList.toggle('is-hidden', t.indexOf(q) === -1);
+    });
+    fb.className = 'search-feedback on' + (hits === 0 ? ' empty' : '');
+    fb.textContent = hits > 0
+      ? '精选短片中匹配「' + input.value.trim() + '」的结果：' + hits + ' 支'
+      : '精选短片中未找到「' + input.value.trim() + '」，可换个歌手名、类型词或短片名试试。';
+  }
+
+  input.addEventListener('input', run);
+  input.addEventListener('search', run);
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && document.activeElement === input){
+      input.value = '';
+      run();
+    }
+  });
+})();
+</script>
+</body>
+                                       </html>
